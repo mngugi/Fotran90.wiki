@@ -7,6 +7,15 @@
 `man gfortran`
 `gfortran --version`
 
+**Output:**
+```fortran
+GNU Fortran 7.5.0
+Copyright (C) 2017 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+```
+
 **Compile a program using 👍🏿**
 `gfortran  helloF90.f90 -o hello`
 
