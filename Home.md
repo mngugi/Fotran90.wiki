@@ -40,6 +40,10 @@ To run this Fortran program, you would typically save it with a .f90 or .f95 ext
 
 ---
 
+### variables.f90 
+
+**Code**
+
 ```Fortran
 
 ! This is a Fortran program that declares and prints various types of variables.
@@ -69,4 +73,34 @@ end program variables
 
 
 ```
+This code declares five variables of different types (`integer, real, complex, character, and logical`) but does not initialize them. It then prints the values of these uninitialized variables, which will typically display random or garbage values since they haven't been assigned specific values.
 
+### variablesExample.f90
+
+```Fortran
+
+program variablesEg
+    implicit none
+
+    integer :: amount
+    real :: pi
+    complex :: frequency
+    character :: initial
+    logical :: isOkay
+
+    amount = 12
+    pi = 3.1415927
+    frequency = (1.0, -0.5)  ! Use the correct variable name "frequency"
+    initial = 'A'
+    isOkay = .false.
+
+    print *, 'The value of amount (integer) is: ', amount
+    print *, 'The value of pi (real) is: ', pi
+    print *, 'The value of frequency (complex) is: ', frequency
+    print *, 'The value of initial (character) is: ', initial
+    print *, 'The value of isOkay (logical) is: ', isOkay
+
+end program variablesEg
+
+
+```
